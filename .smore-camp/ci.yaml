@@ -1,0 +1,6 @@
+auto: false
+checks:
+  - name: validate-skills
+    run: python3 scripts/validate_skills.py
+  - name: unit-tests
+    run: python3 -m unittest discover -s tests
