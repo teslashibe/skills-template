@@ -1,0 +1,6 @@
+{
+  "schema_version": 1,
+  "upstream": "teslashibe/skills-template",
+  "core_dir": "skills/core",
+  "org_dir": "skills/org"
+}
